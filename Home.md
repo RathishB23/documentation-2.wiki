@@ -1,6 +1,6 @@
-Welcome to the PureScript Website!
+**Welcome to the PureScript Website!**
 
-ADVANTAGES OF PURESCRIPT PROGRAMMING LANGUAGE:
+**ADVANTAGES OF PURESCRIPT PROGRAMMING LANGUAGE:**
 
 Compile to readable JavaScript and reuse existing JavaScript code easily
 
