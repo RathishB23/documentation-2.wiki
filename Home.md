@@ -1,5 +1,9 @@
 **Welcome to the PureScript Website!**
 
+**WHAT IS PURESCRIPT?**
+
+PureScript is a strongly-typed functional programming language which compiles to JavaScript programming language.
+
 **ADVANTAGES OF PURESCRIPT PROGRAMMING LANGUAGE:**
 
 Compile to readable JavaScript and reuse existing JavaScript code easily
