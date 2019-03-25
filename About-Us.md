@@ -2,9 +2,13 @@ Welcome to the About Us page!
 
 **ABOUT US**
 
-Getting in touch with the Community:
-***
+PureScript Tool:
 
+The recommended build tool for beginners is Pulp, which can be installed using npm:
+
+npm install -g pulp bower
+
+Getting in touch with the Community:
 
 There are numerous places in which people come together to discuss PureScript:
 
@@ -16,4 +20,4 @@ Discourse - The PureScript Discourse instance.
 
 Regular online gatherings - Upcoming events can be found at gathering.purescript.org and the schedule is documented here.
 
-***
+
