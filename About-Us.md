@@ -2,13 +2,13 @@ Welcome to the About Us page!
 
 **ABOUT US**
 
-PureScript Tool:
+**PureScript Tool:**
 
 The recommended build tool for beginners is Pulp, which can be installed using npm:
 
 npm install -g pulp bower
 
-Getting in touch with the Community:
+**Getting in touch with the Community:**
 
 There are numerous places in which people come together to discuss PureScript:
 
